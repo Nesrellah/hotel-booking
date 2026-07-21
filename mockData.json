@@ -1,0 +1,711 @@
+{
+  "rooms": [
+    {
+      "id": "room-101",
+      "name": "The Vesper Grand Ocean Suite",
+      "category": "Luxury",
+      "pricePerNight": 280,
+      "rating": 4.9,
+      "maxGuests": 2,
+      "beds": "1 King Bed",
+      "sqft": 650,
+      "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80",
+      "description": "Floor-to-ceiling windows featuring panoramic ocean views. Includes a private marble balcony, deep soaking tub, and personalized butler service.",
+      "amenities": ["High-Speed Wi-Fi", "Ocean View", "Private Balcony", "King Bed", "Mini Bar", "24/7 Room Service"],
+      "reviews": [
+        {
+          "id": "rev-101-1",
+          "author": "Sarah Jenkins",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+          "rating": 5,
+          "date": "2026-06-12",
+          "comment": "The ocean view at sunset was worth every penny. Extremely clean and quiet!"
+        },
+        {
+          "id": "rev-101-2",
+          "author": "Michael Chen",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.8,
+          "date": "2026-07-01",
+          "comment": "Loved the soaking tub and quick room service. Will definitely book again."
+        },
+        {
+          "id": "rev-101-3",
+          "author": "Amara Okafor",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-10",
+          "comment": "Waking up to the sound of waves was magical. The butler service was top tier."
+        }
+      ]
+    },
+    {
+      "id": "room-102",
+      "name": "The Vesper Sky Penthouse",
+      "category": "Luxury",
+      "pricePerNight": 520,
+      "rating": 5.0,
+      "maxGuests": 6,
+      "beds": "2 King Beds, 1 Sofa Bed",
+      "sqft": 1200,
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80",
+      "description": "Top-floor ultimate luxury penthouse with a private rooftop plunge pool, 360-degree city vistas, and dedicated private elevator access.",
+      "amenities": ["Private Pool", "Butler Service", "360 Skyline View", "Full Kitchen", "Private Elevator"],
+      "reviews": [
+        {
+          "id": "rev-102-1",
+          "author": "David K.",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-06-28",
+          "comment": "Unmatched luxury. The private plunge pool made our trip unforgettable."
+        },
+        {
+          "id": "rev-102-2",
+          "author": "Jessica Taylor",
+          "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-05",
+          "comment": "Celebrated our anniversary here. Truly a 5-star experience from arrival to checkout."
+        },
+        {
+          "id": "rev-102-3",
+          "author": "Brian Vance",
+          "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-12",
+          "comment": "Worth every single dollar. The elevator directly into the suite is awesome."
+        },
+        {
+          "id": "rev-102-4",
+          "author": "Samantha Wright",
+          "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.9,
+          "date": "2026-07-15",
+          "comment": "The views at night are unbelievable!"
+        }
+      ]
+    },
+    {
+      "id": "room-103",
+      "name": "Luminary Horizon Royal Suite",
+      "category": "Luxury",
+      "pricePerNight": 340,
+      "rating": 4.8,
+      "maxGuests": 2,
+      "beds": "1 California King",
+      "sqft": 720,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80",
+      "description": "Elegantly finished with Italian leather, an in-suite fireplace, dual rain showers, and complimentary champagne on check-in.",
+      "amenities": ["In-suite Fireplace", "California King Bed", "Dual Rain Shower", "Espresso Bar", "Valet Parking"],
+      "reviews": [
+        {
+          "id": "rev-103-1",
+          "author": "Charlotte B.",
+          "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.9,
+          "date": "2026-05-14",
+          "comment": "The fireplace created such a cozy, high-end atmosphere. First-class experience."
+        }
+      ]
+    },
+    {
+      "id": "room-104",
+      "name": "Maison d'Or Velvet Corner Suite",
+      "category": "Luxury",
+      "pricePerNight": 310,
+      "rating": 4.7,
+      "maxGuests": 3,
+      "beds": "1 King Bed, 1 Daybed",
+      "sqft": 680,
+      "image": "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=800&q=80",
+      "description": "Corner suite offering double-exposure city views, velvet lounge seating, premium sound systems, and designer bathrobes.",
+      "amenities": ["Bose Sound System", "City Panorama", "Velvet Lounge", "Designer Toiletries", "Late Check-out"],
+      "reviews": []
+    },
+    {
+      "id": "room-105",
+      "name": "Solstice Presidential Sanctuary",
+      "category": "Luxury",
+      "pricePerNight": 650,
+      "rating": 5.0,
+      "maxGuests": 4,
+      "beds": "2 Super King Beds",
+      "sqft": 1500,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80",
+      "description": "Our pinnacle room offering. Features private sauna, grand piano, private dining hall, and dedicated round-the-clock concierge.",
+      "amenities": ["Private Sauna", "Grand Piano", "Private Dining Room", "24/7 Concierge", "Helipad Access"],
+      "reviews": [
+        {
+          "id": "rev-105-1",
+          "author": "Harrison V.",
+          "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-10",
+          "comment": "The private sauna after a long flight was incredible. Best luxury stay in the city."
+        },
+        {
+          "id": "rev-105-2",
+          "author": "Victoria Sterling",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-14",
+          "comment": "Absolute perfection. The concierge team took care of our every desire."
+        }
+      ]
+    },
+    {
+      "id": "room-106",
+      "name": "Aura Infinity Pool Suite",
+      "category": "Luxury",
+      "pricePerNight": 410,
+      "rating": 4.9,
+      "maxGuests": 2,
+      "beds": "1 King Bed",
+      "sqft": 800,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80",
+      "description": "Direct access to an infinity pool overlooking the valley. Features indoor outdoor living spaces and high-end finishes.",
+      "amenities": ["Infinity Pool", "Valley View", "Outdoor Terrace", "Espresso Bar", "King Bed"],
+      "reviews": [
+        {
+          "id": "rev-106-1",
+          "author": "Lucas Gabriel",
+          "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.9,
+          "date": "2026-06-05",
+          "comment": "The infinity pool view is stunning during sunset."
+        },
+        {
+          "id": "rev-106-2",
+          "author": "Emily Watson",
+          "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-06-19",
+          "comment": "Seamless indoor-outdoor layout. Very relaxing stay."
+        },
+        {
+          "id": "rev-106-3",
+          "author": "Daniel Ross",
+          "avatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.8,
+          "date": "2026-07-02",
+          "comment": "Great coffee in room and incredible service."
+        }
+      ]
+    },
+    {
+      "id": "room-107",
+      "name": "Celestia Skyline Observatory Suite",
+      "category": "Luxury",
+      "pricePerNight": 390,
+      "rating": 4.8,
+      "maxGuests": 2,
+      "beds": "1 King Bed",
+      "sqft": 710,
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80",
+      "description": "Features a glass dome roof above the king bed for stargazing, automated blackout blinds, and private sommelier tasting.",
+      "amenities": ["Glass Observatory Dome", "Automated Blinds", "Wine Cellar", "City View"],
+      "reviews": []
+    },
+    {
+      "id": "room-108",
+      "name": "The Grand Atrium Imperial Loft",
+      "category": "Luxury",
+      "pricePerNight": 480,
+      "rating": 4.9,
+      "maxGuests": 4,
+      "beds": "2 King Beds",
+      "sqft": 1100,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80",
+      "description": "Two-story loft layout with a private spiral staircase, high ceiling glass architecture, and private dining options.",
+      "amenities": ["Two Story Loft", "Spiral Staircase", "Smart Home Automation", "Private Dining"],
+      "reviews": [
+        {
+          "id": "rev-108-1",
+          "author": "Rachel Green",
+          "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-08",
+          "comment": "The loft structure is breathtaking! Feels like staying in a design magazine."
+        }
+      ]
+    },
+    {
+      "id": "room-109",
+      "name": "Emerald Bay Waterfront Haven",
+      "category": "Luxury",
+      "pricePerNight": 360,
+      "rating": 4.7,
+      "maxGuests": 3,
+      "beds": "1 King Bed, 1 Daybed",
+      "sqft": 780,
+      "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=800&q=80",
+      "description": "Waterfront suite with private dock access, deep marble bath, and custom outdoor lounge furniture.",
+      "amenities": ["Waterfront Dock", "Marble Soaking Tub", "Outdoor Lounge", "King Bed"],
+      "reviews": [
+        {
+          "id": "rev-109-1",
+          "author": "Paul Hudson",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.7,
+          "date": "2026-06-21",
+          "comment": "Dock access made taking the water taxi super convenient."
+        }
+      ]
+    },
+    {
+      "id": "room-110",
+      "name": "Seraphina Royal Garden Suite",
+      "category": "Luxury",
+      "pricePerNight": 320,
+      "rating": 4.8,
+      "maxGuests": 2,
+      "beds": "1 King Bed",
+      "sqft": 690,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80",
+      "description": "Surrounded by private botanical gardens with an outdoor heated Jacuzzi and high-end spa bathrobes.",
+      "amenities": ["Outdoor Jacuzzi", "Private Garden", "Spa Services", "King Bed"],
+      "reviews": [
+        {
+          "id": "rev-110-1",
+          "author": "Sophia Martinez",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-03",
+          "comment": "Loved the private Jacuzzi in the garden!"
+        },
+        {
+          "id": "rev-110-2",
+          "author": "Oliver Bennett",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.6,
+          "date": "2026-07-11",
+          "comment": "Super quiet and relaxing atmosphere."
+        }
+      ]
+    },
+
+    {
+      "id": "room-201",
+      "name": "Aura Family Pavilion Suite",
+      "category": "Family",
+      "pricePerNight": 210,
+      "rating": 4.7,
+      "maxGuests": 5,
+      "beds": "1 King Bed, 2 Twin Beds",
+      "sqft": 750,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80",
+      "description": "Spacious family suite designed with connected bedrooms, direct access to the garden courtyard, and child-friendly amenities.",
+      "amenities": ["High-Speed Wi-Fi", "Garden Access", "Connecting Rooms", "Kid Friendly", "Espresso Machine", "Air Conditioning"],
+      "reviews": [
+        {
+          "id": "rev-201-1",
+          "author": "Elena Rostova",
+          "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.7,
+          "date": "2026-05-20",
+          "comment": "Super spacious for our family of 4. Kids loved the garden area!"
+        }
+      ]
+    },
+    {
+      "id": "room-202",
+      "name": "Serenita Family Garden Residence",
+      "category": "Family",
+      "pricePerNight": 240,
+      "rating": 4.8,
+      "maxGuests": 6,
+      "beds": "2 Queen Beds, 1 Bunk Bed",
+      "sqft": 820,
+      "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=800&q=80",
+      "description": "Ideal for larger families. Features a custom bunk bed nook for children, board games library, and enclosed patio.",
+      "amenities": ["Bunk Bed Nook", "Board Game Collection", "Private Patio", "Smart TV with Netflix", "Kitchenette"],
+      "reviews": [
+        {
+          "id": "rev-202-1",
+          "author": "Jason Miller",
+          "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-06-02",
+          "comment": "The bunk beds were a huge hit with our kids! Very thoughtful setup for families."
+        },
+        {
+          "id": "rev-202-2",
+          "author": "Karen Philips",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.6,
+          "date": "2026-06-25",
+          "comment": "Kitchenette saved us so much money on breakfasts."
+        }
+      ]
+    },
+    {
+      "id": "room-203",
+      "name": "Crown & Crest Family Connecting Suite",
+      "category": "Family",
+      "pricePerNight": 225,
+      "rating": 4.6,
+      "maxGuests": 5,
+      "beds": "1 King Bed, 2 Single Beds",
+      "sqft": 700,
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80",
+      "description": "Two adjoining rooms linked by an interior privacy door. Includes two full bathrooms and child-safety feature fittings.",
+      "amenities": ["Dual Bathrooms", "Privacy Interlock Door", "Child Safety Lock System", "Mini Fridge", "Breakfast Included"],
+      "reviews": []
+    },
+    {
+      "id": "room-204",
+      "name": "Azure Coastal Family Villa",
+      "category": "Family",
+      "pricePerNight": 290,
+      "rating": 4.9,
+      "maxGuests": 7,
+      "beds": "2 King Beds, 2 Twin Beds",
+      "sqft": 950,
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+      "description": "A standalone family retreat near the pool deck with a full dining table, washer/dryer, and beach equipment pack.",
+      "amenities": ["In-room Washer/Dryer", "Poolside View", "Beach Gear Included", "Dining Table", "High Chairs"],
+      "reviews": [
+        {
+          "id": "rev-204-1",
+          "author": "Samantha Reed",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.8,
+          "date": "2026-07-11",
+          "comment": "Having the washer/dryer with toddlers made this vacation stress-free."
+        }
+      ]
+    },
+    {
+      "id": "room-205",
+      "name": "Grand Horizon Family Bunk Studio",
+      "category": "Family",
+      "pricePerNight": 195,
+      "rating": 4.5,
+      "maxGuests": 5,
+      "beds": "1 Queen Bed, 1 Queen Bunk Bed",
+      "sqft": 600,
+      "image": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80",
+      "description": "Modern layout built for active families on vacation, featuring clever storage spaces and soundproofed walls.",
+      "amenities": ["Soundproof Walls", "Under-Bed Storage", "Multiple USB-C Stations", "Microwave", "Free WiFi"],
+      "reviews": []
+    },
+    {
+      "id": "room-206",
+      "name": "Sunny Meadow Family Lodge",
+      "category": "Family",
+      "pricePerNight": 230,
+      "rating": 4.7,
+      "maxGuests": 6,
+      "beds": "2 Queen Beds, 1 Pullout Sofa",
+      "sqft": 800,
+      "image": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80",
+      "description": "Spacious wood-accented family lodge with easy ground-floor access to playground and outdoor sports courts.",
+      "amenities": ["Playground Nearby", "Ground Floor Access", "Kitchenette", "Smart TV"],
+      "reviews": [
+        {
+          "id": "rev-206-1",
+          "author": "Tom Holland",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.7,
+          "date": "2026-06-14",
+          "comment": "Super convenient location right near the playground."
+        },
+        {
+          "id": "rev-206-2",
+          "author": "Lisa Kudrow",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.8,
+          "date": "2026-07-02",
+          "comment": "Plenty of room for all 5 of us without feeling cramped."
+        }
+      ]
+    },
+    {
+      "id": "room-207",
+      "name": "Palm Cove Family Duplex",
+      "category": "Family",
+      "pricePerNight": 260,
+      "rating": 4.8,
+      "maxGuests": 6,
+      "beds": "1 King Bed, 2 Twin Beds, 1 Daybed",
+      "sqft": 880,
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+      "description": "Two-level family duplex featuring a kid's gaming nook on the upper floor and living room downstairs.",
+      "amenities": ["Two Story Layout", "Gaming Console", "High-Speed WiFi", "Dual Bathrooms"],
+      "reviews": [
+        {
+          "id": "rev-207-1",
+          "author": "Chris Evans",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-07-01",
+          "comment": "The gaming console kept the kids entertained when it rained!"
+        }
+      ]
+    },
+    {
+      "id": "room-208",
+      "name": "Pinecrest Family Suite",
+      "category": "Family",
+      "pricePerNight": 200,
+      "rating": 4.4,
+      "maxGuests": 4,
+      "beds": "2 Queen Beds",
+      "sqft": 650,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80",
+      "description": "Cozy forest-view room with two comfortable queen beds, ideal for smaller families or weekend getaways.",
+      "amenities": ["Forest View", "Two Queen Beds", "Mini Fridge", "Microwave"],
+      "reviews": []
+    },
+    {
+      "id": "room-209",
+      "name": "Seaside Family Retreat",
+      "category": "Family",
+      "pricePerNight": 275,
+      "rating": 4.9,
+      "maxGuests": 6,
+      "beds": "2 King Beds",
+      "sqft": 900,
+      "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80",
+      "description": "Steps away from the beach shore, complete with outdoor shower setup, high chairs, and crib availability upon request.",
+      "amenities": ["Beachfront Access", "Outdoor Shower", "Baby Crib Available", "Full Kitchen"],
+      "reviews": [
+        {
+          "id": "rev-209-1",
+          "author": "Natalie Portman",
+          "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+          "rating": 5.0,
+          "date": "2026-06-18",
+          "comment": "Unbelievable location. Walked directly onto the sand."
+        },
+        {
+          "id": "rev-209-2",
+          "author": "Mark Ruffalo",
+          "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.8,
+          "date": "2026-07-04",
+          "comment": "Crib was set up before we arrived. Great hospitality!"
+        }
+      ]
+    },
+    {
+      "id": "room-210",
+      "name": "Starlight Family Cabin Suite",
+      "category": "Family",
+      "pricePerNight": 215,
+      "rating": 4.6,
+      "maxGuests": 5,
+      "beds": "1 King Bed, 1 Bunk Bed",
+      "sqft": 710,
+      "image": "https://images.unsplash.com/photo-1566195992011-5f6b21e539aa?auto=format&fit=crop&w=800&q=80",
+      "description": "Rustic charm combined with modern comfort, featuring a cozy fireplace seating nook for evening family time.",
+      "amenities": ["Fireplace Nook", "Bunk Beds", "Smart TV", "Coffee Maker"],
+      "reviews": []
+    },
+
+    {
+      "id": "room-301",
+      "name": "Elysian Deluxe Double Bed Room",
+      "category": "Double Bed",
+      "pricePerNight": 140,
+      "rating": 4.5,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 480,
+      "image": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80",
+      "description": "Comfortable room featuring two double beds, high-speed fiber connection, and ergonomic layout ideal for friends or group travelers.",
+      "amenities": ["Fiber Wi-Fi", "Two Double Beds", "Workstation", "Smart TV", "Mini Fridge"],
+      "reviews": [
+        {
+          "id": "rev-301-1",
+          "author": "Marcus Thorne",
+          "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.5,
+          "date": "2026-07-04",
+          "comment": "Great double bed room for traveling with friends. Very clean and great value."
+        }
+      ]
+    },
+    {
+      "id": "room-302",
+      "name": "Coastal Garden Double",
+      "category": "Double Bed",
+      "pricePerNight": 115,
+      "rating": 4.3,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 410,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80",
+      "description": "Cozy, modern room with two double plush beds located just a short walk away from local coastal cafes and boardwalks.",
+      "amenities": ["Wi-Fi", "Air Conditioning", "Coffee Maker", "Beach Towels"],
+      "reviews": []
+    },
+    {
+      "id": "room-303",
+      "name": "Urban Skyline Double Executive",
+      "category": "Double Bed",
+      "pricePerNight": 160,
+      "rating": 4.6,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 510,
+      "image": "https://images.unsplash.com/photo-1566195992011-5f6b21e539aa?auto=format&fit=crop&w=800&q=80",
+      "description": "High-floor room with two double pillow-top beds, blackout curtains, and dual vanity mirrors in the bathroom.",
+      "amenities": ["City View", "Dual Vanity Bathroom", "Blackout Curtains", "In-Room Safe", "Coffee & Tea Maker"],
+      "reviews": [
+        {
+          "id": "rev-303-1",
+          "author": "Liam Vance",
+          "avatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.7,
+          "date": "2026-06-18",
+          "comment": "Blackout shades worked like a charm. Beds were super soft."
+        }
+      ]
+    },
+    {
+      "id": "room-304",
+      "name": "The Velvet Oak Classic Double",
+      "category": "Double Bed",
+      "pricePerNight": 130,
+      "rating": 4.4,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 450,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80",
+      "description": "Warm wood accents with two double beds, high-speed Wi-Fi, and a small sitting area for relaxed casual stays.",
+      "amenities": ["Wood Finish Interiors", "Sitting Nook", "HD Smart TV", "Hairdryer & Iron", "Free Breakfast"],
+      "reviews": []
+    },
+    {
+      "id": "room-305",
+      "name": "Mirage Poolside Twin-Double Room",
+      "category": "Double Bed",
+      "pricePerNight": 175,
+      "rating": 4.7,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 520,
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+      "description": "Ground floor double bed setup with glass sliding doors opening directly out onto the resort pool patio area.",
+      "amenities": ["Direct Pool Access", "Private Sunbeds", "Mini Bar", "Air Conditioning", "Bathrobes"],
+      "reviews": [
+        {
+          "id": "rev-305-1",
+          "author": "Chloe Bennett",
+          "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.8,
+          "date": "2026-07-09",
+          "comment": "Stepping straight from the room into the pool deck was fantastic!"
+        }
+      ]
+    },
+    {
+      "id": "room-306",
+      "name": "Metro Studio Double Bed Room",
+      "category": "Double Bed",
+      "pricePerNight": 125,
+      "rating": 4.2,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 420,
+      "image": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80",
+      "description": "Efficient city center room featuring two double beds, USB charging hubs everywhere, and fast check-in.",
+      "amenities": ["City Center", "USB Charging Hubs", "Free Wi-Fi", "Keyless Entry"],
+      "reviews": []
+    },
+    {
+      "id": "room-307",
+      "name": "Horizon Vista Double Studio",
+      "category": "Double Bed",
+      "pricePerNight": 150,
+      "rating": 4.6,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 490,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80",
+      "description": "Spacious double bed configuration with panoramic window views, desk area, and small refrigerator.",
+      "amenities": ["Panorama Windows", "Workplace Desk", "Mini Refrigerator", "Air Conditioning"],
+      "reviews": [
+        {
+          "id": "rev-307-1",
+          "author": "Andrew Scott",
+          "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.6,
+          "date": "2026-06-30",
+          "comment": "Desk was great for getting work done while traveling."
+        }
+      ]
+    },
+    {
+      "id": "room-308",
+      "name": "Breeze Bay Double Sanctuary",
+      "category": "Double Bed",
+      "pricePerNight": 135,
+      "rating": 4.4,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 440,
+      "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=800&q=80",
+      "description": "Bright coastal room with light pastel accents, double plush mattresses, and balcony overlooking the courtyard.",
+      "amenities": ["Courtyard Balcony", "Plush Mattresses", "Coffee Maker", "Free Wi-Fi"],
+      "reviews": []
+    },
+    {
+      "id": "room-309",
+      "name": "Highland Wood Double Comfort",
+      "category": "Double Bed",
+      "pricePerNight": 120,
+      "rating": 4.3,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 430,
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80",
+      "description": "Warmly lit room with custom wood finishes, two comfortable double beds, and high-pressure rainfall shower.",
+      "amenities": ["Rainfall Shower", "Custom Wood Design", "Smart TV", "Iron & Board"],
+      "reviews": [
+        {
+          "id": "rev-309-1",
+          "author": "Hannah Abbott",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.3,
+          "date": "2026-07-06",
+          "comment": "Shower pressure was amazing! Great budget option."
+        }
+      ]
+    },
+    {
+      "id": "room-310",
+      "name": "Solarium Plaza Double Suite",
+      "category": "Double Bed",
+      "pricePerNight": 165,
+      "rating": 4.7,
+      "maxGuests": 4,
+      "beds": "2 Double Beds",
+      "sqft": 530,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80",
+      "description": "Top-level double room flooded with natural light, featuring twin double beds and complimentary breakfast buffet voucher.",
+      "amenities": ["Free Breakfast Buffet", "Top Floor", "Natural Sunlight", "Mini Bar"],
+      "reviews": [
+        {
+          "id": "rev-310-1",
+          "author": "George Clooney",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.9,
+          "date": "2026-06-22",
+          "comment": "Loved the breakfast buffet included with this room!"
+        },
+        {
+          "id": "rev-310-2",
+          "author": "Jennifer Aniston",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+          "rating": 4.6,
+          "date": "2026-07-13",
+          "comment": "Very bright and clean."
+        }
+      ]
+    }
+  ],
+  "bookings": []
+}
